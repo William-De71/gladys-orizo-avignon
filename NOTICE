@@ -1,0 +1,22 @@
+Gladys Orizo Avignon integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Orizo, the tram and bus network of the Grand Avignon, published
+by the Grand Avignon on
+https://transport.data.gouv.fr/datasets/reseau-orizo-grand-avignon
+(files served by the Cityway platform of the network, api.maas-fr.cityway.fr,
+through their stable links on data.gouv.fr) under the Licence Ouverte / Open
+Licence 2.0 (Etalab): https://www.etalab.gouv.fr/licence-ouverte-open-licence/.
+Source: Orizo, Grand Avignon. The widgets show the source (Orizo) and the
+time of each reading. The files under test/fixtures are extracts of these
+data, kept under the same licence.
+
+The logo on cover.jpg and docs/assets/cover.svg is the logo of the Orizo
+network, from Wikimedia Commons ("Logo-orizo.png", public domain, author
+Orizo - Grand Avignon); the marks belong to Orizo and the Grand Avignon.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Orizo or Grand Avignon.
